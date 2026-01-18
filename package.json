@@ -1,0 +1,26 @@
+{
+  "name": "picklebook-court-booking",
+  "version": "1.0.0",
+  "description": "Professional Pickleball Court Booking Platform",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm start",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "install:all": "npm run install:frontend && npm run install:backend"
+  },
+  "keywords": [
+    "pickleball",
+    "booking",
+    "court",
+    "react",
+    "firebase",
+    "nodejs"
+  ],
+  "author": "Shweta",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
